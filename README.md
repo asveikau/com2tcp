@@ -28,11 +28,6 @@ including any intermediate certs, and a private key.
 
 You may specify -tcp or -tls multiple times to listen on multiple ports.
 
-You may customize serial port parameters using:
-
-    com2tcp.exe -device <dev> -config <config string> ...
-
-
 ## Building
 
 This project relies on some of my other submodules, which includes a Makefile
