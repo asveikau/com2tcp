@@ -448,6 +448,7 @@ exit:
                        "com2tcp -list\n\tList devices.\n"
                        "com2tcp -device <serial port> -tcp <port>\n\tUnencrypted TCP server.\n"
                        "com2tcp -device <serial port> -pemfile <cert.pem> -tls <port>\n\tTLS/SSL server.  PEM file should contain cert chain and private key.\n"
+                       "com2tcp -device <serial port> -config baud=115200 ...\n\tExample to set baud rate.  Full options for config string at MSDN for BuildCommDCB().\n"
                        "\nNote it is possible to specify both -tcp and -tls, including multiple times for multiple ports.\n"
       );
    }
